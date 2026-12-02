@@ -13,7 +13,7 @@ A collection of my solutions to the Advent of Code puzzles.
 <td>2019</td>
 </tr>
 <tr>
-<th>Stars</th><td>39</td><td>31</td><td>35</td><td></td><td></td>
+<th>Stars</th><td>40</td><td>31</td><td>35</td><td></td><td></td>
 </tr>
 <tr>
 <th>Years</th>
@@ -29,17 +29,42 @@ A collection of my solutions to the Advent of Code puzzles.
 <tr>
 <th>Years</th>
 <td><a href="https://github.com/enigm4tik/advent-of-code/tree/main/2025">2025</a></td>
-<td><a href=""></a></td>
+<td><a href="https://github.com/enigm4tik/advent-of-code/tree/main/2026">2026</a></td>
 <td><a href=""></a></td>
 <td><a href=""></a></td>
 <td><a href=""></a></td>
 </tr>
 <tr>
-<th>Stars</th><td>16</td><td></td><td></td><td></td><td></td>
+<th>Stars</th><td>16</td><td>2</td><td></td><td></td><td></td>
 </tr>
 </table>
 
 ## Calendar View
+
+### [Advent of Code 2026](https://github.com/enigm4tik/advent-of-code/tree/main/2026) (2 ⭐)
+
+<table>
+<tr>
+        <th colspan="7">December</th>
+    </tr>
+    <tr>
+    <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2026/day01.py">01</a></th>
+    <th>02</th>
+	<th>03</th>
+	<th>04</th>
+	<th>05</th>
+	<th>06</th>
+    </tr>
+    <tr>
+    <th>07</th>
+    <th>08</th>
+    <th>09</th>
+	<th>10</th>
+	<th>11</th>
+	<th>12</th>
+    <th></th>
+    </tr>
+</table>
 
 ### [Advent of Code 2025](https://github.com/enigm4tik/advent-of-code/tree/main/2025) (16 ⭐)
 
@@ -435,7 +460,7 @@ A collection of my solutions to the Advent of Code puzzles.
         <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2015/day17.py">17</a></th>
         <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2015/day18.py">18</a></th>
         <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2015/day19.cpp">19</a></th>
-        <th>20</th>
+        <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2015/day20.py">20</a></th>
     </tr>
     <tr>
         <th>21</th>
