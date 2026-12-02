@@ -9,7 +9,7 @@
     <tr>
     <th></th>
     <th><a href="https://adventofcode.com/2026/day/1">01</a></th>
-    <th>02</th>
+    <th><a href="https://adventofcode.com/2026/day/2">02</a></th>
 	<th>03</th>
 	<th>04</th>
 	<th>05</th>
@@ -32,3 +32,4 @@ Calendar has links to the puzzles on adventofcode.com
 Solution | Name | Info | Notes
 :--- | :-- | :---  | :----
 [Day 01](https://github.com/enigm4tik/advent-of-code/blob/main/2026/day01.py) | Dusty Shed | List comprehension | Very simple list operations
+[Day 02](https://github.com/enigm4tik/advent-of-code/blob/main/2026/day02.py) | Fulminating Farmland | Logic Puzzle | Took a break, had an idea, it worked :) 

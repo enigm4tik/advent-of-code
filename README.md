@@ -41,15 +41,16 @@ A collection of my solutions to the Advent of Code puzzles.
 
 ## Calendar View
 
-### [Advent of Code 2026](https://github.com/enigm4tik/advent-of-code/tree/main/2026) (2 ⭐)
+### [Advent of Code 2026](https://github.com/enigm4tik/advent-of-code/tree/main/2026) (4 ⭐)
 
 <table>
 <tr>
         <th colspan="7">December</th>
     </tr>
     <tr>
+    <th></th>
     <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2026/day01.py">01</a></th>
-    <th>02</th>
+    <th><a href="https://github.com/enigm4tik/advent-of-code/blob/main/2026/day02.py">02</a></th>
 	<th>03</th>
 	<th>04</th>
 	<th>05</th>
